@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+    <title>CV Eileen Gutierrez</title>
+    <style>
+        .name {
+            /*ancho*/
+            width:100%;
+            /*largo*/
+            height: 300px;
+            /*color de fondo*/
+            background-color:#E0D2C3;
+            /*colocar el color de la clase estilo diagonal*/
+            transform: skew(-5deg);
+        }
+        body{
+             /*Insercion de las margenes*/
+            margin: 0;
+            /* Espaciado interno */
+            padding: 0;
+            /*color pantalla etiqueta cuerpo*/
+            background-color: #EDAF97
+        }
+
+        .name .content {
+            width:50%;
+           height: 50%;
+            /*marcador de posicion*/
+            position:absolute;
+            /*direccion hacia donde mover el estilo seleccionado*/
+            left:25%;
+        }
+        .name .content .p-1 {
+            color:antiquewhite;
+            font-family: "open sans", serif;
+            font-weight: bold;
+            /*Tamaño de la letra*/
+            font-size: 45px;
+            transform: skew(5deg);
+        }
+        .name .content .p2 {
+           color:bisque;
+            font-family: "open sans", serif;
+            /*Tamaño de la letra*/
+            font-size: 25px;
+            transform: skew(5deg);
+        }
+        .info {
+            width: 90%;
+            height: auto;
+            background-color: burlywood;
+            /*colocacion de espacio para evitar el cruce con el div anterior*/
+            margin: 5% auto;
+            /*asignacion margenes div clase info*/
+            padding: 20px;
+        }
+        .info .tituloseccion {
+            color: #EDAF97;
+            /*asigfnacion de fonde de texto*/
+            font-family: ¨'Gill Sans', sans-serif¨;
+            /*asignacion de tamaño de letra*/
+            font-size: xx-large;
+            /*alineacion de texto en la mitad de la pagina*/
+            text-align: center;
+            /*asignacion de la negrilla en el texto*/
+            font-weight: bolder;
+            /*asignacion linea debajo del titulo donde "dashed" significa punteado*/
+            border-bottom: 2px dashed #EDAF97;
+        }
+        .info .titulonombre {
+            color: #dc754c;
+            font-family: ¨'Gill Sans', sans-serif¨;
+            font-weight: bolder;
+            font-size: large;
+            /* copdigo para que quede un elemento seguido del otro */
+            display: inline;
+        }
+        .info .infonombre {
+            color: #e36c82;
+            font-family: ¨'Gill Sans', sans-serif¨;
+            font-weight: normal;
+            font-size: large;
+            display: inline;
+        }
+        .name .img {
+           position: absolute;
+           top: 18%;
+           right: 5%;
+           width: 180px;
+           height: 180px;
+           border-radius: 100%;
+          transform: skew(5deg);
+          /*redireccionar la imagen*/
+          overflow: hidden;
+        }
+        .name .img img {
+            width: 180px;
+            height: 320px;
+        }
+    
+    </style>
+</head>
+<body>
+    <!--creacion de la hoja de vida-->
+    <!--creacion de la hoja de vida acerca de mi perfil laboral-->
+     <div class="name">    
+        <div class="img">
+        <img src="Eileenfoto.jpeg"alt=""></div>
+        <div class="content">
+            <p class="p1">Eileen Gutierrez Fonseca</p>
+            <p class="p2">18 años, profesional</p>
+        </div>
+    </div>
+    <div class="info">
+        <p class="tituloinfo">Información Personal</p>
+        <p class="titulonombre">Nombres y apellidos:</p>
+        <p class="infonombre">Eileen Gutierrez Fonseca</p><br>
+        <p class="titulonombre">Telefono:</p>
+        <p class="infonombre">+(57)3142820164</p><br>
+        <p class="titulonombre">Email:</p>
+        <p class="infonombre">eileengutierrez016@gmail.com</p>
+    </div>
+    <div class="info">
+        <p class="tituloseccion">Perfil laboral</p>
+        <p class="infonombre">Desarrolladora web con experiencia en HTML, CSS y JavaScript. Apasionada por crear experiencias digitales atractivas y funcionales.</p>
+    </div>
+
+</body>
+</html>
